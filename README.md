@@ -11,4 +11,4 @@ I have excellent coding skills, as well as an ability to convert requirements in
 
 ### Skills 🌐
 
-`HTML` `CSS` `JavaScript` `TypeScript` `TailwindCSS` `Bootstrap` `NodeJS` `NextJS` `React` `ExpressJS` `MongoDB` `MySQL` `GIT/GITHUB`
+`HTML` `CSS` `JavaScript` `TypeScript` `TailwindCSS` `Bootstrap` `NodeJS` `NextJS` `React` `ExpressJS` `MongoDB` `PostgreSql` `GIT/GITHUB`
